@@ -5,7 +5,7 @@ profile:
   photo: images/1694917209758.jpg
   resume: bowler_andrew_resume.pdf
   location: Newton, Massachusetts
-  bio: Software with 5 years supporting high-volume consumer electronics and robotics. Architects Python-based factory test platforms that have increased yield from 95% to 99% while reducing cycle time by 75%. Brings production-grade software practices—CI/CD, automated releases, and rigorous validation—to hardware testing environments.
+  bio: Software engineer with 5 years supporting high-volume consumer electronics and robotics. Architects Python-based factory test platforms that have increased yield from 95% to 99% while reducing cycle time by 75%. Brings production-grade software practices—CI/CD, automated releases, and rigorous validation—to hardware testing environments.
 
 contact:
   email: "--"
@@ -86,7 +86,7 @@ experience:
     period: January 2020 - June 2020
     highlights:
       - Developed software to control a 3-axis CNC machine using Python, Lua, and Mach4 to enable ground-penetrating radar (GPR) antennas to synchronize position and measurement data
-      - Simulated GPR antennas using XFdtd to varying degrees of real-world accuracy to compare the measured electromagnetic properties of the insulating foam to the nominal values
+      - Simulated GPR antennas using XFdtd to compare the measured electromagnetic properties of the insulating foam to the nominal values
       - Replicated real-world test cases of GPR applications in XFdtd and used MATLAB to generate data from existing samples to enable faster testing and research during quarantine
     
   - title: Test Engineer Co-Op
@@ -94,9 +94,9 @@ experience:
     location: Andover, MA
     period: January 2019 - August 2019
     highlights:
-      - Self-taught Mentor Graphics to create the source files and communicated with Sunstone and Screaming Circuits to produce the new PCB interface
-      - Wrote and filled out verification/qualification/instruction forms to ensure industrial and legal compliance
-      - Learned C# and SCPI to update legacy software to integrate a new arbitrary waveform generator into an existing calibration setup for outgoing ultrasound equipment
+      - Self-taught Mentor Graphics to create an eight-layer signal processing PCB, reducing noise and ringing in ultrasound calibration tests by 98%
+      - Drafted and reported on verification, qualification, and instruction forms to guarantee industrial and legal compliance
+      - Used C# and SCPI to integrate a new arbitrary waveform generator into an existing calibration setup for outgoing ultrasound equipment
 
 
 projects:
